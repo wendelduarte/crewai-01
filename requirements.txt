@@ -1,3 +1,6 @@
 crewai
 langchain
-crewai[google-genai]
+crewai[google-genai,chromadb]
+crewai-tools
+google-genai
+python-dotenv
